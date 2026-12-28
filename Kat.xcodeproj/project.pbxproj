@@ -29,6 +29,28 @@
 		B909471130E0A5120091875C /* KatUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KatUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B903B4B530E31D0600622FF8 /* Exceptions for "KatTests" folder in "KatTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Integration/.gitkeep,
+				Performance/.gitkeep,
+			);
+			target = B909470630E0A5120091875C /* KatTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		B903B4B630E31D0600622FF8 /* Exceptions for "KatTests" folder in "Compile Sources" phase from "KatTests" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = B909470330E0A5120091875C /* Sources */;
+			membershipExceptions = (
+				Integration/.gitkeep,
+				Performance/.gitkeep,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B90946FA30E0A50F0091875C /* Kat */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -37,6 +59,10 @@
 		};
 		B909470A30E0A5120091875C /* KatTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B903B4B530E31D0600622FF8 /* Exceptions for "KatTests" folder in "KatTests" target */,
+				B903B4B630E31D0600622FF8 /* Exceptions for "KatTests" folder in "Compile Sources" phase from "KatTests" target */,
+			);
 			path = KatTests;
 			sourceTree = "<group>";
 		};
