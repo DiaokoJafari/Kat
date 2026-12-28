@@ -1,0 +1,10 @@
+
+included:
+  - Kat
+
+excluded:
+  - DerivedData
+  - .build
+  - Pods
+
+# Start with SwiftLint's default rules.
