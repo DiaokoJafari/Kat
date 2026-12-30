@@ -27,6 +27,30 @@ Secrets.swift
 *Secrets*.plist
 .env
 .env.*
+!.env.example
 *.pem
 *.p12
 *.mobileprovision
+
+# Firebase
+GoogleService-Info.plist
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Firebase Service Account & Admin Credentials
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Additional API keys / configs
+*Keys*.plist
+*APIKey*.plist
+
+# Additional private keys
+*.p8
+*.key
+
+# Firebase Service Account Credentials
+*service_account*.json
